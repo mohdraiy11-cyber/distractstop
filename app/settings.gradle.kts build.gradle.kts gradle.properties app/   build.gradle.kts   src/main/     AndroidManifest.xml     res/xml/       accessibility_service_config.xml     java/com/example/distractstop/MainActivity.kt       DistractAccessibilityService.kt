@@ -1,0 +1,12 @@
+settings.gradle.kts
+build.gradle.kts
+gradle.properties
+app/
+  build.gradle.kts
+  src/main/
+    AndroidManifest.xml
+    res/xml/
+      accessibility_service_config.xml
+    java/com/example/distractstop/
+      MainActivity.kt
+      DistractAccessibilityService.kt
